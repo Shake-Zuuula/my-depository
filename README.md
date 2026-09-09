@@ -1,28 +1,27 @@
 # my-depository
 
-September 9th 2026:
+September 9th, 2026
+--
+    /* 
+     * Author: Dagan Vasquez, Dr. Mark Lehr's template
+     * Date: 9/9/2023
+     * Purpose: 'Hello World' program for testing IDE
+     */
 
-Hello World Program
+        //System Libraries Here
+        #include <iostream>
+        using namespace std;
 
-/* 
- * Author: Dagan Vasquez, Dr. Mark Lehr's template
- * Date: 9/9/2023
- * Purpose: 'Hello World' program for testing IDE
- */
+        //User Libraries Here
 
-//System Libraries Here
-#include <iostream>
-using namespace std;
+        //Global Constants Only, No Global Variables
+        //Constants like PI, e, Gravity, Conversions, 2D array size only!
 
-//User Libraries Here
+    //Function Prototypes Here
 
-//Global Constants Only, No Global Variables
-//Constants like PI, e, Gravity, Conversions, 2D array size only!
-
-//Function Prototypes Here
-
-//Program Execution Begins Here
-int main(int argc, char** argv) {
+    //Program Execution Begins Here
+    int main(int argc, char** argv) {
+    
     //Set Random Number Seed Here
     
     //Declare all Variables Here
@@ -38,5 +37,5 @@ int main(int argc, char** argv) {
 
     //Exit
     return 0;
-}
+    }
  
