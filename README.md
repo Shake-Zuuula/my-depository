@@ -1,5 +1,6 @@
 # my-depository
 //December 19th, 2026 Project 2 directory
+//SEE CODE, NOT PREVIEW
 -- 
 //Definitely Not Battleship ver. 2.5,
 //built off of Definitely Not Battleship ver. 1.0
