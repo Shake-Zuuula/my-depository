@@ -4,4 +4,4 @@
 
 //December 19th, 2026
 
-//See attached files for project code and Doxygen documentation
+//See attached files for project code and Doxygen documentation of it
